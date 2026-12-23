@@ -1,7 +1,0 @@
-Para ejecutar la validacion de certificados vencidos, usar el siguiente comando:
-
-for i in $(/usr/lib/vmware-vmafd/bin/vecs-cli store list); do echo STORE $i; /usr/lib/vmware-vmafd/bin/vecs-cli entry list --store $i --text | egrep "Alias|Not After"; done
-
-vSphere Security Certificates: https://docs.vmware.com/en/VMware-vSphere/6.7/com.vmware.psc.doc/GUID-779A011D-B2DD-49BE-B0B9-6D73ECF99864.html
-How to use vSphere Certificate Manager to Replace SSL Certificates: https://knowledge.broadcom.com/external/article/318946/how-to-use-vsphere-certificate-manager-t.html
-Regenerate vSphere 6.x, 7.x, and 8.0 certificates using self-signed VMCA: https://knowledge.broadcom.com/external/article?legacyId=2112283
